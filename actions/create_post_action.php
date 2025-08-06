@@ -75,4 +75,4 @@ if ($success) {
     header("Location: ../create_post_form.php");
     exit;
 }
-?>
+

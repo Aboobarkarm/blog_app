@@ -67,4 +67,4 @@ if ($success) {
     header("Location: register_form.php");
     exit;
 }
-?>
+

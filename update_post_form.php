@@ -1,4 +1,10 @@
 <?php
+
+error_reporting(E_ALL);
+ini_set("display_errors", 1);
+
+
+
 session_start();
 require_once './config/db.php';
 
@@ -137,6 +143,8 @@ $image_url = $post['image_url'];
       display: inline-block;
       text-align: center;
       transition: background-color 0.3s ease;
+      min-width: 140px;
+      box-sizing: border-box;
     }
 
     .btn-primary {
@@ -175,10 +183,13 @@ $image_url = $post['image_url'];
 
       .button-group {
         flex-direction: column;
+        align-items: stretch;
       }
 
       .btn {
         width: 100%;
+        min-width: 0;
+        margin: 0;
       }
     }
   </style>

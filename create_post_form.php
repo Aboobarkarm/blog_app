@@ -165,7 +165,7 @@ $old = $_SESSION['old'] ?? [];
     <div class="create-container">
       <div class="header">
         <h1>Create New Post</h1>
-        <p>Share your thoughts with the Writewise community</p>
+        <p>Share your thoughts with the community</p>
       </div>
 
       <div class="form-container">

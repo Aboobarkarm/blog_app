@@ -18,4 +18,3 @@ try {
 } catch (PDOException $e) {
     echo "❌ Error creating table: " . $e->getMessage();
 }
-?>

@@ -20,4 +20,4 @@ try {
 } catch (PDOException $e) {
     echo "❌ Error creating posts table: " . $e->getMessage();
 }
-?>
+
